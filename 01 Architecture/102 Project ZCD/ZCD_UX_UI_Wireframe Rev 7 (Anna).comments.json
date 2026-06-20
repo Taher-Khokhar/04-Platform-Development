@@ -1,0 +1,31 @@
+{
+  "doc": "ZCD_UX_UI_Wireframe Rev 7 (Anna).md",
+  "version": "2.0",
+  "comments": [
+    {
+      "anchor": {
+        "selectedText": "02. Create ZCD Baseline and Overview",
+        "displayText": "02. Create ZCD Baseline and Overview",
+        "textContext": {
+          "prefix": "s require a new draft version.\n\n\n---\n\n# ",
+          "suffix": "\n\n## 1. Document Purpose\n\nThis document "
+        },
+        "markdownRange": {
+          "startOffset": 20453,
+          "endOffset": 20489
+        }
+      },
+      "status": "open",
+      "thread": [
+        {
+          "id": "5afe80f8-02db-4f9b-8caf-3cec89a40fdc",
+          "author": "Unknown",
+          "body": "The document is too long and needs to be split into several documeents baseed on subject\nDo this ffrom here.",
+          "created": "2026-06-20T09:55:54.837Z",
+          "edited": null
+        }
+      ],
+      "id": "1e7f23d6-3361-41bb-9055-87c02e017b91"
+    }
+  ]
+}
